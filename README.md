@@ -4,7 +4,7 @@ An end-to-end, microsecond-precision benchmarking harness and live I2S deploymen
 
 ## 1. Overview & Architecture
 
-- **Target Hardware:** Heltec Wireless Tracker (ESP32-S3 Dual-Core Xtensa LX7 @ 240 MHz, 8 MB QIO Flash, 320 KB Internal SRAM)
+- **Target Hardware:** Heltec Wireless Tracker (ESP32-S3 Dual-Core Xtensa LX7 @ 240 MHz, 8 MB QIO Flash, 512 KB Internal SRAM (~320 KB usable DRAM/heap))
 - **Audio Sensor:** External INMP441 Omnidirectional I2S MEMS Microphone (24-bit word in 32-bit slot, 16 kHz Mono Left)
   - **Pinout:** `VDD → 3V3`, `GND → GND`, `L/R → GND`, `WS → GPIO 17`, `SCK → GPIO 7`, `SD → GPIO 6`
 - **Framework:** ESP-IDF v5.3.1 (`espressif/esp-tflite-micro` v1.4.1, `espressif/esp-nn` v1.4.1 SIMD acceleration)
@@ -74,7 +74,7 @@ idf.py -p COM7 flash monitor
 
 - `docs/ESP32S3_TinyML_KWS_Progress_Report_v2.docx` — Full methodology, Core 1 80 Hz HPF analysis, and 43-event detection log.
 - `docs/ESP32S3_TinyML_KWS_Presentation_v2.pptx` — Progress presentation with embedded 300 DPI plots and speaker notes.
-- `docs/ESP32S3_Thesis_Scope_and_IEEE_Journal_Comparison_v3.docx` — Thesis scope specification and full-PDF audit of 9 peer-reviewed IEEE journal baselines.
+- `docs/ESP32S3_Thesis_Scope_and_IEEE_Journal_Comparison_v4.docx` — Thesis scope specification and full-PDF audit of 9 peer-reviewed IEEE journal baselines.
 - `results/ESP32S3_TinyML_KWS_Benchmark_Data_v2.xlsx` — Raw 171-window (`real-mic-v2`, 8,550 frames) and 67-window (`real-mic-v1`, 3,350 frames) telemetry with formulas.
 
 ## 7. Primary Peer-Reviewed References
